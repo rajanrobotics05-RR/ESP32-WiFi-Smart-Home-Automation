@@ -138,4 +138,6 @@ Developed by: Rajan Robotics
 Category: ESP32 | IoT | Home Automation
 Hardware: ESP32 DevKit V1 + 2-Channel Relay
 
+![ESP32 Smart Home Automation](ESP32_Smart_Home_Automation.png)
+
 Vision to Reality – Rajan Robotics
